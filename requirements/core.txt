@@ -1,0 +1,7 @@
+beautifulsoup4
+lxml
+pytest
+pytest-asyncio
+selectolax
+trafilatura
+transformers
